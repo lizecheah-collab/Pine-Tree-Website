@@ -465,3 +465,31 @@ html{scroll-behavior:smooth}
 .prog-links a{font-weight:800;color:var(--leaf);text-decoration:none}
 .prog-links a:hover{text-decoration:underline}
 .branch-link{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
+
+/* parent app & tips */
+#parent-app{padding-block:44px}
+.app-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+@media (max-width:760px){.app-grid{grid-template-columns:1fr;gap:24px}}
+.app-txt{display:grid;gap:12px;min-width:0}
+.app-txt .eyebrow{display:flex;align-items:center;gap:8px}
+.app-txt .lead{color:var(--muted);margin:0;max-width:56ch}
+.app-feat{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:480px){.app-feat{grid-template-columns:1fr}}
+.app-feat li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;display:grid;gap:2px}
+.app-feat b{font-family:var(--display)}
+.app-feat span{color:var(--muted);font-size:.92rem}
+.app-note{background:#20382A;color:#fff;border-radius:16px;padding:14px 16px;line-height:1.5}
+.app-note b{color:#F6C76B}
+.app-media{justify-self:center;width:100%;max-width:300px}
+.vid-card{position:relative;margin:0;border-radius:20px;overflow:hidden;background:#20382A;box-shadow:0 10px 28px -16px rgba(74,46,34,.45)}
+.vid-card video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#20382A}
+.tips{display:grid;gap:28px;margin-top:8px}
+.tip{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:18px}
+@media (max-width:640px){.tip{grid-template-columns:1fr;gap:16px}.tip .vid-card{max-width:260px;margin:0 auto}}
+.tip-txt{display:grid;gap:10px;min-width:0}
+.tip-n{font-family:var(--display);font-weight:800;color:var(--orange);font-size:1.1rem}
+.tip h2{font-size:clamp(1.3rem,3vw,1.7rem)}
+.tip ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tip li{display:grid;gap:2px;padding-left:14px;border-left:3px solid var(--leaf)}
+.tip li span{color:var(--muted)}
+.tips-cta{margin-top:28px}
