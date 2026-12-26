@@ -494,3 +494,7 @@ html{scroll-behavior:smooth}
 .tip li span{color:var(--muted)}
 .tips-cta{margin-top:28px}
 @media (max-width:600px){#parent-app{padding-block:32px}.app-feat{grid-template-columns:1fr 1fr;gap:8px}.app-feat li{padding:10px 12px}.app-feat span{font-size:.84rem}.app-media{max-width:200px}}
+
+.tip-ph{position:relative;margin:0}
+.tip-ph img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+@media (max-width:640px){.tip .tip-ph{max-width:260px;margin:0 auto}}
