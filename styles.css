@@ -432,3 +432,36 @@ html{scroll-behavior:smooth}
   .comp-types div{scroll-snap-align:start}
   .plogos-strip figure:nth-child(n+5){display:none}
 }
+
+/* landing pages */
+.lp-hero{padding-block:8px 44px}
+.lp-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+@media (max-width:860px){.lp-grid{grid-template-columns:1fr;gap:24px}}
+.lp-txt{display:grid;gap:14px;min-width:0}
+.lp-txt .lead{color:var(--muted);font-size:1.05rem;max-width:60ch;margin:0}
+.lp-facts{margin:6px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.lp-facts div{padding:12px 0;border-top:1px solid var(--line);min-width:0}
+.lp-facts dt{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.lp-facts dd{margin:4px 0 0;font-weight:700;color:var(--ink)}
+.lp-facts dd a{color:var(--leaf)}
+@media (max-width:420px){.lp-facts{grid-template-columns:1fr}}
+.lp-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lp-photos-one{grid-template-columns:1fr;max-width:360px}
+.lp-ph{position:relative;margin:0}
+.lp-ph img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.lp-map-row{max-width:760px}
+.lp-map iframe{height:320px}
+.lp-levels{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:700px){.lp-levels{grid-template-columns:1fr}}
+.lp-level{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:8px}
+.lp-level p{color:var(--muted);margin:0}
+.lp-faq{margin-top:4px}
+.lp-chips{margin-top:2px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.9rem}
+.foot-nav a{color:var(--muted);font-weight:700;text-decoration:none}
+.foot-nav a:hover{color:var(--ink)}
+
+.prog-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:6px}
+.prog-links a{font-weight:800;color:var(--leaf);text-decoration:none}
+.prog-links a:hover{text-decoration:underline}
+.branch-link{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
