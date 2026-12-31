@@ -498,3 +498,6 @@ html{scroll-behavior:smooth}
 .tip-ph{position:relative;margin:0}
 .tip-ph img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
 @media (max-width:640px){.tip .tip-ph{max-width:260px;margin:0 auto}}
+
+.tip-more{font-weight:800;color:var(--leaf);text-decoration:none;justify-self:start}
+.tip-more:hover{text-decoration:underline}

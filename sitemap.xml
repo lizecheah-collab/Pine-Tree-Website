@@ -1,14 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pinetreelearninghub.com/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
-  <url><loc>https://pinetreelearninghub.com/taman-molek.html</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
-  <url><loc>https://pinetreelearninghub.com/mutiara-rini.html</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
-  <url><loc>https://pinetreelearninghub.com/clay-art-classes.html</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
-  <url><loc>https://pinetreelearninghub.com/drawing-classes.html</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
-  <url><loc>https://pinetreelearninghub.com/workshops-parties.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
-  <url><loc>https://pinetreelearninghub.com/about.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
-  <url><loc>https://pinetreelearninghub.com/partners.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
-  <url><loc>https://pinetreelearninghub.com/merchandise.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://pinetreelearninghub.com/grow.html</loc><lastmod>2026-12-26</lastmod><priority>0.5</priority></url>
-  <url><loc>https://pinetreelearninghub.com/why-art-matters.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://pinetreelearninghub.com/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/about.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/about.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/partners.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/partners.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/merchandise.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/merchandise.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/merchandise.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/grow.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/grow.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/grow.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/taman-molek.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/taman-molek.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/taman-molek.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/mutiara-rini.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/mutiara-rini.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/mutiara-rini.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/clay-art-classes.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/clay-art-classes.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/clay-art-classes.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/drawing-classes.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/drawing-classes.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/drawing-classes.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/workshops-parties.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/workshops-parties.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/workshops-parties.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/why-art-matters.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/why-art-matters.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/why-art-matters.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/about.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/about.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/partners.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/partners.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/merchandise.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/merchandise.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/merchandise.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/grow.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/grow.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/grow.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/taman-molek.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/taman-molek.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/taman-molek.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/mutiara-rini.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/mutiara-rini.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/mutiara-rini.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/clay-art-classes.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/clay-art-classes.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/clay-art-classes.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/drawing-classes.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/drawing-classes.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/drawing-classes.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/workshops-parties.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/workshops-parties.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/workshops-parties.html"/>
+  </url>
+  <url><loc>https://pinetreelearninghub.com/ms/why-art-matters.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pinetreelearninghub.com/why-art-matters.html"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://pinetreelearninghub.com/ms/why-art-matters.html"/>
+  </url>
 </urlset>
